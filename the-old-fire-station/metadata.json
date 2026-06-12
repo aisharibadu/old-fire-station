@@ -1,0 +1,6 @@
+{
+  "name": "The Old Fire Station",
+  "description": "Artisan café, bar, and bakery in Salford featuring Lark Hill Brewery, fresh sourdough bread, and sustainable local sourcing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
